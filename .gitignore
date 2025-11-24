@@ -1,0 +1,5 @@
+# build directory
+build/
+
+# python
+__pycache__/
